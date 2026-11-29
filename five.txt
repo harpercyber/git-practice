@@ -1,1 +1,5 @@
-This is five, one of the coolest numbers.
+<<<<<<< HEAD
+Five is a cool number.
+=======
+Five is a cool number.
+>>>>>>> main
